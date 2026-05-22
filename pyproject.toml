@@ -1,0 +1,31 @@
+[project]
+name = "movie-tonight"
+version = "0.1.0"
+description = "Semantic movie search using Kaggle TMDB, Sentence Transformers, and Turbovec"
+requires-python = ">=3.11"
+dependencies = [
+  "kagglehub",
+  "pandas",
+  "numpy",
+  "pyarrow",
+  "sentence-transformers",
+  "turbovec",
+  "streamlit",
+  "pydantic",
+  "rich",
+  "tqdm",
+  "duckdb",
+  "orjson",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "ruff",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.ruff]
+line-length = 100

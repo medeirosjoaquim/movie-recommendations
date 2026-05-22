@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files (large, regenerated from pipeline)
+data/raw/
+data/processed/*.parquet
+data/processed/*.npy
+data/processed/*.json
+data/indexes/*.tvim
+data/indexes/*.tq
+
+# Keep directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/indexes/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models cache
+models/
+
+# Env
+.env
+
+# Test cache
+.pytest_cache/
+
+# Torch hub
+torch_hub/
